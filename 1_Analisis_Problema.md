@@ -1,5 +1,5 @@
 ## Contexto ##
-Un gimansio necesita un sistema para registros de usuarios, entrenadores y rutinas.
+Un gimnasio necesita un sistema para registros de usuarios, entrenadores y rutinas.
 
 ## Actores principales: ##
 • Administrador del gimnasio: Gestiona usuarios, entrenadores y rutinas.
